@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<!-- saved from url=-->
+<html lang="pt-br">
+
+<head>
+    
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROLETA MAGICA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <h1>Roleta Magica</h1>
+    </header>
+
+    <main>
+        <main>
+            <div class="space-y-4 pt-2 pb-4 border-b border-gray-700">
+                <h2 class="text-xl font-bold text-neon-green flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="compass" class="lucide lucide-compass w-5 h-5">
+                        <path
+                            d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z">
+                        </path>
+                        <circle cx="12" cy="12" r="10"></circle>
+                    </svg> RACE
+                </h2>
+                <div id="racetracker-sequence"
+                    class="bg-gray-900 rounded-lg border border-gray-700 flex overflow-x-auto p-2">
+
+                    <div class="sequence-number bg-G
+            opacity-40">
+                        0
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        32
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        15
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        19
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        4
+                    </div>
+
+                    <div class="sequence-number bg-R
+            is-neighbor">
+                        21
+                    </div>
+
+                    <div class="sequence-number bg-B
+            is-neighbor">
+                        2
+                    </div>
+
+                    <div class="sequence-number bg-R
+            is-target">
+                        25
+                    </div>
+
+                    <div class="sequence-number bg-B
+            is-neighbor">
+                        17
+                    </div>
+
+                    <div class="sequence-number bg-R
+            is-neighbor">
+                        34
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        6
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        27
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        13
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        36
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        11
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        30
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        8
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        23
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        10
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        5
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        24
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        16
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        33
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        1
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        20
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        14
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        31
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        9
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        22
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        18
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        29
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        7
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        28
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        12
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        35
+                    </div>
+
+                    <div class="sequence-number bg-R
+            opacity-40">
+                        3
+                    </div>
+
+                    <div class="sequence-number bg-B
+            opacity-40">
+                        26
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </main>
+    <main>
+        <main>
+            <main>
+                <div class="main-sys-padrao-12" style="display: block;">
+                    <div class="form-padrao-12-container">
+                        <form id="form-padrao-12">
+                            <input type="button" value="RESETAR" onclick="resetTimeLinePadrao12()">
+                            <input type="text" placeholder="Digite o número" id="input-padrao-12" autocomplete="off">
+                            <input type="submit" value="ENVIAR">
+                        </form>
+                    </div>
+            </main>
+            <!-- caixa 1  -->
+            <div class="main-body-wrapper-padrao-12">
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-padrao-12-body"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">1</span></div>
+                        <h4>Padrão 15</h4>
+                    </div>
+                </div>
+                <!-- caixa 2-->
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-padrao-12-body-cores"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-azul">1</span></div>
+                        <h4>Padrão 18</h4>
+                    </div>
+                </div>
+                <!-- caixa 3-->
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-caixa3"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-azul">1</span></div>
+                        <h4>Padrão 21</h4>
+                    </div>
+                </div>
+                <!-- caixa 4-->
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-caixa4"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-vermelho">1</span></div>
+                        <h4>Triagulação 6 7 8</h4>
+                    </div>
+                </div>
+                <!-- caixa 5-->
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-caixa5"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-azul">1</span></div>
+                        <h4>Triagulação 21 22 23</h4>
+                    </div>
+                </div>
+                <!-- caixa 6-->
+                <div class="main-body-division">
+                    <div class="quadrado-padrao-12-container">
+                        <div class="quadrado-padrao-12-body" id="quadrado-caixa6"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-azul">1</span></div>
+                        <h4>Triagulação 32 33 34</h4>
+                    </div>
+                </div>
+            </div>
+                <!-- historico-->
+        </main>
+
+        <main>
+            <h4>Historico:</h4>            
+                <div class="main-body-historico-division">
+                    <div class="quadrado-historico-container">
+                        <div class="quadrado-historico-body" id="quadrado-historico"><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">25</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-vermelho">32</span><span
+                                class="numero-quadrado-padrao-12 numero-escrito-branco numero-azul">1</span></div>
+                    </div>
+                </div>
+        </main>
+        <footer>
+            <p>&copy; Roleta Magica 2026. Todos os direitos reservados.Maior de 18 anos</p>
+        </footer>
+    </main>
+</body>
+
+</html>
